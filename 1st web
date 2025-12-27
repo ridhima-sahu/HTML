@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>1st web</title>
+</head>
+<body style="background-color:powderblue;">
+<h1 style="font-family: Bookman Old Style;text-align: center;border:2px solid mediumseagreen;">Hello Ridhima!</h1>
+<b style="color:tomato;">Good Morning.How's your day going?</b>
+
+   <p> <mark>Be calm and paitent.<del>Stop thinking about others</del><ins><q>FUCK THEM.</q></ins> Take care of your self, focus on you work, Keep growing and learning:)</mark></p>
+<p><cite>This is my first time writing a code with HTML, trying to learn new things and hope to learn it fast and get an Internship in 2nd year and try to become Strong Independent Women.</cite></p>
+<hr>
+<a href="https://web.mitsgwalior.in/">MITs Web site</a>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB2V_EFDc44vPTLQ3ilBFCVJy6ii11Btq-Wg&s">Mits logo</img>
+
+</body>
+</html>
